@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chanchal Koli - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .contact-info {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.95em;
+        }
+
+        .contact-info span {
+            padding: 5px 10px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 3px solid #667eea;
+            font-weight: 600;
+        }
+
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .education-item, .project-item, .certification-item {
+            margin-bottom: 25px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #764ba2;
+        }
+
+        .education-item h3, .project-item h3, .certification-item h3 {
+            color: #667eea;
+            margin-bottom: 8px;
+        }
+
+        .education-item p, .certification-item p {
+            margin-bottom: 5px;
+            color: #666;
+        }
+
+        .project-item p {
+            margin-bottom: 5px;
+            color: #666;
+        }
+
+        .project-item a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .project-item a:hover {
+            text-decoration: underline;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .skill-category h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .skill-category ul {
+            list-style: none;
+        }
+
+        .skill-category li {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .skill-category li:last-child {
+            border-bottom: none;
+        }
+
+        .certification-item .date {
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        .strengths {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .strength-badge {
+            background: #e8e4f7;
+            color: #764ba2;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+
+        .languages {
+            display: flex;
+            gap: 30px;
+        }
+
+        .language-item {
+            background: #f9f9f9;
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+
+        .language-item strong {
+            color: #667eea;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Chanchal Koli</h1>
+            <div class="contact-info">
+                <span>📞 +91 8800248837</span>
+                <span>✉️ chanchal1938657@gmail.com</span>
+                <span>📍 D-80/1 Yadav Nagar, Samaypur Badli, Delhi – 110042</span>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Objective</h2>
+                <p>Looking for Internship / Part-Time or Full-Time Job</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Career Objective</h2>
+                <p>Postgraduate student pursuing MCA in Data Analytics at Chandigarh University, with a strong foundation in programming, data visualization, and analytics. Seeking internships or part-time or full-time roles to apply and grow in real-world data-driven environments.</p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Education</h2>
+                
+                <div class="education-item">
+                    <h3>Chandigarh University</h3>
+                    <p><strong>Master of Computer Applications (MCA), Data Analytics</strong></p>
+                    <p>2025 – 2027 (Pursuing)</p>
+                </div>
+
+                <div class="education-item">
+                    <h3>University of Delhi</h3>
+                    <p><strong>B.A. Programme (Computer Applications + Mathematics)</strong></p>
+                    <p>2022 – 2025</p>
+                </div>
+
+                <div class="education-item">
+                    <h3>Mount Abu Public School</h3>
+                    <p><strong>Senior Secondary (12th), CBSE – Science</strong></p>
+                    <p><strong>Secondary (10th), CBSE</strong></p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Programming Languages</h4>
+                        <ul>
+                            <li>Python</li>
+                            <li>C++</li>
+                            <li>HTML</li>
+                            <li>PHP</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Tools & Platforms</h4>
+                        <ul>
+                            <li>Excel</li>
+                            <li>Power BI</li>
+                            <li>Tableau</li>
+                            <li>MySQL</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Concepts</h4>
+                        <ul>
+                            <li>Data Analytics</li>
+                            <li>Data Visualization</li>
+                            <li>Data Mining</li>
+                            <li>Data Structures</li>
+                            <li>Operating Systems</li>
+                            <li>Machine Learning</li>
+                            <li>Deep Learning</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Projects</h2>
+                
+                <div class="project-item">
+                    <h3>Amazon Sales Dashboard</h3>
+                    <p><strong>Tools:</strong> Excel, Tableau</p>
+                    <p><strong>Project Link:</strong> <a href="#amazon-dashboard">Available</a></p>
+                    <p>Created an interactive dashboard to visualize regional sales performance, track KPIs, identify key business trends, finding state wise discounts and payment methods.</p>
+                </div>
+
+                <div class="project-item">
+                    <h3>Superstore Dashboard</h3>
+                    <p><strong>Tools:</strong> Tableau</p>
+                    <p><strong>Project Link:</strong> <a href="#superstore-dashboard">Available</a></p>
+                    <p>Created an interactive dashboard to visualize month on month sales, sales with respect to state, regional sales performance, track KPIs and identify key business trends.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Courses & Certifications</h2>
+                
+                <div class="certification-item">
+                    <h3>Deloitte Data Analytics Job Simulation (via Forage)</h3>
+                    <p><span class="date">Completed: 1st July 2025</span></p>
+                    <p>Simulated real tasks performed by analysts at Deloitte, including data analysis and forensic reporting. Developed professional problem-solving and data interpretation skills in a corporate environment.</p>
+                </div>
+
+                <div class="certification-item">
+                    <h3>Introduction to Data Analytics</h3>
+                    <p><span class="date">Completed: 26th July 2025 | Certificate Code: 8688501</span></p>
+                    <p>Gained foundational knowledge in data analytics lifecycle, Excel operations, and introductory SQL. Learned how to extract, clean, and interpret data for business insights.</p>
+                </div>
+
+                <div class="certification-item">
+                    <h3>Data Analytics Projects</h3>
+                    <p><span class="date">Completed: 31st July 2025 | Certificate Code: 8704740</span></p>
+                    <p>Worked on real-world datasets involving data cleaning, transformation, and visualization using tools like Excel and Tableau. Demonstrated practical application of analytics skills.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Languages</h2>
+                <div class="languages">
+                    <div class="language-item">
+                        <strong>English</strong> – Fluent
+                    </div>
+                    <div class="language-item">
+                        <strong>Hindi</strong> – Native
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Personal Strengths</h2>
+                <div class="strengths">
+                    <span class="strength-badge">Self-Confident</span>
+                    <span class="strength-badge">Positive Attitude</span>
+                    <span class="strength-badge">Problem-Solving Ability</span>
+                    <span class="strength-badge">Responsible</span>
+                    <span class="strength-badge">Punctual</span>
+                    <span class="strength-badge">Honest</span>
+                    <span class="strength-badge">Dedicated</span>
+                    <span class="strength-badge">Focused</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
